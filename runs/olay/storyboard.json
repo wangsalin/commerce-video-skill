@@ -1,0 +1,12 @@
+{
+  "version":"1.0","platform":"douyin","aspect_ratio":"9:16","fps":30,"duration_s":18,"bpm":100,"voice_profile_id":"local_edge_tts_zh-CN-XiaoxiaoNeural",
+  "product":{"name":"精华沐浴露双瓶套装","brand":"OLAY 玉兰油","bottle_colors":[[239,213,180],[244,235,220]],"label":"OLAY","size":"500g","demo_text":"烟酰胺 · 双瓶演示","reference_images":["derived_lock_card_front.png","derived_lock_card_detail.png","derived_lock_card_scale.png"]},
+  "scenes":[
+    {"id":"s01","start":0,"end":3,"shot":"hook","visual":"双瓶快速推近","action":"手指敲击瓶身","voice":"五百克双瓶，先看起泡动作","caption":"500g双瓶，先看起泡动作","product_ref":"front","claim_ids":["c_size_a","c_size_b"],"sfx":["tap"]},
+    {"id":"s02","start":3,"end":6,"shot":"reveal","visual":"双瓶并列转正","action":"展示透光与柔滑标签","voice":"透光和柔滑，各是五百克","caption":"透光 / 柔滑 · 各500g","product_ref":"front","claim_ids":["c_variant_a","c_variant_b","c_size_a","c_size_b"],"sfx":["whoosh"]},
+    {"id":"s03","start":6,"end":9,"shot":"detail","visual":"标签细节推近","action":"指向烟酰胺成分","voice":"配方里有烟酰胺，先把事实讲清","caption":"成分事实：烟酰胺","product_ref":"detail","claim_ids":["c_ingredient"],"sfx":["click"]},
+    {"id":"s04","start":9,"end":12,"shot":"demo","visual":"手上挤出沐浴露并揉开泡沫","action":"可见起泡动作","voice":"挤一点，加水揉开，看泡沫变化","caption":"动作演示：挤出 / 加水 / 揉开","product_ref":"scale","claim_ids":[],"sfx":["foam"]},
+    {"id":"s05","start":12,"end":15,"shot":"trust","visual":"瓶身与手掌同框","action":"手持比例展示","voice":"瓶身和手掌同框，大小不用猜","caption":"手持比例，大小不用猜","product_ref":"scale","claim_ids":[],"sfx":["soft"]},
+    {"id":"s06","start":15,"end":18,"shot":"close","visual":"双瓶回到画面中央","action":"轻推向镜头","voice":"想看哪瓶，按你的沐浴习惯选","caption":"按沐浴习惯选","product_ref":"front","claim_ids":[],"sfx":["impact"]}
+  ]
+}

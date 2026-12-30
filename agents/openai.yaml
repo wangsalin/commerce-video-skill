@@ -1,0 +1,7 @@
+interface:
+  display_name: "Commerce Video Skill"
+  short_description: "Evidence-led commerce short video production"
+  brand_color: "#D97706"
+  default_prompt: "Use $commerce-video-skill to turn a product listing into a fact-checked, voiced, captioned commerce short video."
+policy:
+  allow_implicit_invocation: true

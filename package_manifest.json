@@ -1,0 +1,12 @@
+{
+  "package": "commerce-video-skill",
+  "version": "0.1.0",
+  "validated": true,
+  "entrypoint": "SKILL.md",
+  "samples": [
+    {"name": "olay", "video": "runs/olay/final.mp4", "validation": "runs/olay/validation_report.json"},
+    {"name": "thermo-mug", "video": "runs/thermo-mug/final.mp4", "validation": "runs/thermo-mug/validation_report.json"}
+  ],
+  "paid_calls_executed": false,
+  "notes": ["Local draft renderer used", "Official product image match still requires human review before publishing"]
+}

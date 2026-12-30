@@ -1,0 +1,15 @@
+# Generated media and local caches
+runs/*/bgm.wav
+runs/*/voice.mp3
+runs/*/silent.mp4
+runs/*/mixed.mp4
+runs/*/product_card.png
+runs/*/s0*.png
+runs/*/tts.py
+runs/*/concat.txt
+runs/*/frame_*.png
+__pycache__/
+*.pyc
+
+# Local archives
+*.zip

@@ -1,0 +1,39 @@
+{
+  "product": "不锈钢保温杯",
+  "input_type": "example_fixture",
+  "claims": [
+    {
+      "id": "c_material",
+      "field": "material",
+      "value": "不锈钢",
+      "source": "fixture_description",
+      "confidence": "medium",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_capacity",
+      "field": "capacity",
+      "value": "unknown",
+      "source": "fixture_missing",
+      "confidence": "none",
+      "status": "unknown",
+      "used_in_script": false
+    },
+    {
+      "id": "c_lid",
+      "field": "lid",
+      "value": "旋盖",
+      "source": "fixture_description",
+      "confidence": "medium",
+      "status": "confirmed",
+      "used_in_script": true
+    }
+  ],
+  "reference_images": {
+    "front": "derived_lock_card_front.png",
+    "detail": "derived_lock_card_detail.png",
+    "scale": "derived_lock_card_scale.png",
+    "reference_status": "fixture_vector_lock"
+  }
+}

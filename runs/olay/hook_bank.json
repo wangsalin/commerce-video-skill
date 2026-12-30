@@ -1,0 +1,11 @@
+{
+  "selected":"500g双瓶，先看起泡动作",
+  "hooks":[
+    {"id":"h1","formula":"数字+动作","text":"500g双瓶，先看起泡动作","status":"safe"},
+    {"id":"h2","formula":"反常识","text":"不是越多泡越好，先看怎么揉","status":"safe"},
+    {"id":"h3","formula":"尴尬+原因","text":"洗完紧绷？先看这一步","status":"safe"},
+    {"id":"h4","formula":"开箱反应","text":"我先注意到的是双瓶分工","status":"safe"},
+    {"id":"h5","formula":"留存挑战","text":"三秒看懂双瓶怎么选","status":"safe"},
+    {"id":"h6","formula":"具体事实","text":"透光柔滑各500g，动作给你看","status":"safe"}
+  ]
+}

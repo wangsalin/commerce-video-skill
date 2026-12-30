@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "name": "duration_sum",
+      "passed": true,
+      "detail": "18.0s"
+    },
+    {
+      "name": "final.mp4",
+      "passed": true
+    },
+    {
+      "name": "captions.srt",
+      "passed": true
+    },
+    {
+      "name": "cover.png",
+      "passed": true
+    }
+  ],
+  "run_dir": "commerce-video-skill\\runs\\olay"
+}

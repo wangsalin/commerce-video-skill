@@ -1,0 +1,11 @@
+{
+  "voice_id": "local_edge_tts_zh-CN-XiaoxiaoNeural",
+  "provider": "edge-tts",
+  "language": "zh-CN",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "speed": "+0%",
+  "pitch": "+0Hz",
+  "emotion": "warm_conversational",
+  "locked": true,
+  "notes": "本地草稿音色，最终外部 TTS 需保留同一 voice_id 或人工听审"
+}

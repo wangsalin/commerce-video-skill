@@ -1,0 +1,84 @@
+{
+  "product": "OLAY 玉兰油精华沐浴露双瓶套装",
+  "input_type": "user_description",
+  "claims": [
+    {
+      "id": "c_brand",
+      "field": "brand",
+      "value": "OLAY 玉兰油",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_variant_a",
+      "field": "variant",
+      "value": "透光",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_variant_b",
+      "field": "variant",
+      "value": "柔滑",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_size_a",
+      "field": "size",
+      "value": "500g",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_size_b",
+      "field": "size",
+      "value": "500g",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_ingredient",
+      "field": "ingredient",
+      "value": "烟酰胺",
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "confirmed",
+      "used_in_script": true
+    },
+    {
+      "id": "c_effect",
+      "field": "whitening_effect",
+      "value": null,
+      "source": "user_prompt",
+      "confidence": "high",
+      "status": "unknown",
+      "used_in_script": false
+    },
+    {
+      "id": "c_price",
+      "field": "price",
+      "value": null,
+      "source": "user_prompt_missing",
+      "confidence": "none",
+      "status": "unknown",
+      "used_in_script": false
+    }
+  ],
+  "reference_images": {
+    "front": "derived_lock_card_front.png",
+    "detail": "derived_lock_card_detail.png",
+    "scale": "derived_lock_card_scale.png",
+    "reference_status": "derived_from_user_prompt_not_listing_photo"
+  }
+}

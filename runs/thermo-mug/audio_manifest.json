@@ -1,0 +1,18 @@
+{
+  "voice": {
+    "voice_id": "local_edge_tts_zh-CN-XiaoxiaoNeural",
+    "path": "voice.mp3",
+    "locked": true
+  },
+  "bgm": {
+    "path": "bgm.wav",
+    "mode": "generated_local",
+    "license": "original_synth",
+    "gain_db": -14
+  },
+  "mix": {
+    "target_lufs": -14,
+    "true_peak_db": -1
+  },
+  "sfx": []
+}

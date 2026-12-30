@@ -1,0 +1,9 @@
+{
+  "category":"body_wash_cosmetic",
+  "fit":"conditional",
+  "ai_host_allowed":"facts_and_action_demo_only",
+  "human_review_required":true,
+  "risk_flags":["cosmetic_claims","skin_result_must_not_be_generated"],
+  "safe_demo":"双瓶外观、500g 标签、挤压/起泡动作、成分事实",
+  "blocked_demo":"肤色变白、医学效果、虚构用户前后对比"
+}

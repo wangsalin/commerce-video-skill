@@ -1,0 +1,14 @@
+{
+  "bgm": {
+    "mode": "generated_local",
+    "path": "bgm.wav",
+    "license": "original_synth",
+    "gain_db": -18,
+    "ducking_db": -6,
+    "bpm": 100
+  },
+  "voice": {"voice_id": "local_edge_tts_zh-CN-XiaoxiaoNeural", "gain_db": 0},
+  "mix": {"target_lufs": -14, "true_peak_db": -1, "loudnorm": "I=-14:TP=-1:LRA=11"},
+  "sfx": [],
+  "license": {"bgm": "original_synth", "voice": "edge-tts local draft"}
+}
