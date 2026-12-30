@@ -45,7 +45,7 @@ def main():
     for f in files:
         checks.append({'name':f,'passed':(run/f).exists()})
         if not (run/f).exists(): fail(f'missing output {f}',errors)
-    report={'passed':not errors,'errors':errors,'warnings':warnings,'checks':checks,'run_dir':str(run)}
+    report={'passed':not errors,'errors':errors,'warnings':warnings,'checks':checks,'run_dir':run.as_posix()}
     (run/'validation_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(report,ensure_ascii=False,indent=2))
     sys.exit(0 if not errors else 1)
